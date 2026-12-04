@@ -13,7 +13,7 @@ Node 需要 20 以上。
 
 ```bash
 cd 你的项目目录
-teamai init https://github.com/your-org/my-team-teamai.git
+teamai init https://gitee.com/zck200342/teamai.git --role dev
 ```
 
 - 角色选 `dev` 或 `qa`，不确定就选 `dev`。
