@@ -9,4 +9,5 @@ servers:
     command: uvx
     args:
       - mcp-server-fetch
-    timeout: 60
+    # 单位是毫秒：Codex 渲染成 startup_timeout_sec = 60000/1000 = 60
+    timeout: 60000
