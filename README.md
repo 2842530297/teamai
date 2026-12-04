@@ -35,7 +35,7 @@ teamai.yaml              团队身份：仓库地址、平台、语言、下发�
 manifest/
   roles.yaml             角色 → 命名空间（谁能拿到哪批资源）
   projects.yaml          项目 → 命名空间（可选）
-skills/                  AI 技能，一个技能一个文件夹，里面是 SKILL.md
+skills/                  AI 技能：skills/<命名空间>/<技能名>/SKILL.md
 rules/                   编码规则：单文件 .md，或 <名字>/RULE.md 文件夹
 agents/                  子代理定义（.yaml，或 <名字>/AGENT.md）
 claudemd/                写进 CLAUDE.md / AGENTS.md 的团队手册
@@ -52,11 +52,14 @@ benchmarks/              评测套件
 members/                 名册占位（真正的名册在 teamai-reports 分支）
 ```
 
-两条摆放规则：
+三条摆放规则（都按 teamai 0.30 实测过）：
 
-1. **放在根级 = 所有成员都有**：`rules/code-style.md`、`skills/team-conventions/`。
-2. **多一层目录名 = 命名空间**：`rules/backend/api-errors/RULE.md` 只在角色声明了 `backend` 命名空间时才下发。
-   同名时，命名空间里的文件**整体替换**根级的同名文件，不是逐行合并。
+1. **根级文件所有角色都收**：`rules/code-style.md`、`claudemd/team.md`。
+2. **多一层目录名 = 命名空间**：`rules/backend/api-errors/RULE.md` 只在角色声明了 `backend` 时下发。
+   同名时，命名空间里的文件**整体替换**根级同名文件，不是逐行合并。
+3. **技能必须放进命名空间**：设了 `manifest/roles.yaml` 之后，只有 `skills/<命名空间>/<技能名>/` 会下发，
+   而且要那个角色点名了该命名空间。所以团队通用技能放在 `skills/common/`，两个角色都写着 `skills: [common]`。
+   根级 `skills/<技能名>/` 只对没设角色的成员生效。
 
 ## 成员怎么接入（3 步）
 
