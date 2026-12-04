@@ -1,0 +1,7 @@
+# 团队钩子示例。钩子不会生成 .claude 下的文件，而是被写进各工具的
+# settings.json / hooks.json（例如 .claude/settings.json 的 hooks 段）。
+hooks:
+  - id: example-notice
+    description: 示例钩子：会话结束时打印一行提醒（演示用，可直接删除）
+    event: Stop
+    command: echo [teamai] example hook fired
