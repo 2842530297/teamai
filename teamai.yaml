@@ -1,9 +1,10 @@
 # 团队身份配置：teamai 靠这个文件识别仓库。改动都要提交到 main。
-team: my-team
-description: my-team 的团队 AI 资源仓库（技能 / 规则 / 子代理 / 环境变量）
-# 换成你自己的仓库地址；用 teamai init 时它也会自动写入
-repo: https://github.com/your-org/my-team-teamai.git
-provider: github
+team: teamai
+description: 团队 AI 资源仓库（技能 / 规则 / 子代理 / 环境变量）
+# 团队仓库地址：成员 init 时用这个
+repo: https://gitee.com/zck200342/teamai.git
+# Gitee 不在 teamai 内置平台列表里，走通用 Git（系统 git + 凭据助手管认证）
+provider: git
 language: zh
 
 sharing:

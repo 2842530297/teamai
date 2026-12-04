@@ -1,4 +1,4 @@
-# my-team 团队 AI 资源仓库
+# teamai 团队 AI 资源仓库
 
 这个仓库是团队的 **AI 资源事实源（main 分支）**：成员用 Claude Code、Codex、Cursor、Trae、通义灵码等工具时，
 读到的团队技能、编码规则、子代理、环境变量，全部由这里决定。
@@ -8,13 +8,14 @@
 （`.claude/skills/`、`.cursor/rules/`、`AGENTS.md` 里的托管块……）并写入对应位置。
 
 ```
-   GitHub 仓库（本仓库 main 分支）
-             │  teamai pull
-             ▼
-     成员电脑上的 teamai 缓存
-             │  按各工具自己的格式渲染
-   ┌─────────┼──────────┬──────────┐
-Claude Code  Codex   Cursor    其它工具
+       远程仓库（本仓库 main 分支）
+   https://gitee.com/zck200342/teamai.git
+                │  teamai pull
+                ▼
+        成员电脑上的 teamai 缓存
+                │  按各工具自己的格式渲染
+   ┌────────────┼───────────┬──────────┐
+Claude Code    Codex      Cursor    其它工具
 ```
 
 ## 三个分支，各管一件事
@@ -25,7 +26,7 @@ Claude Code  Codex   Cursor    其它工具
 | `teamai-reports` | 成员名册、会话统计 | teamai 自动提交，不要手改 |
 | `teamai-learnings` | 团队沉淀的经验 | 人 review 后合并 |
 
-后两个是孤儿分支（与 main 没有共同历史），第一次接入时才会出现，暂时看不到是正常的。
+后两个是孤儿分支（与 main 没有共同历史），第一次有人接入时才会自动出现，暂时看不到是正常的。
 
 ## 目录结构
 
@@ -57,38 +58,29 @@ members/                 名册占位（真正的名册在 teamai-reports 分支
 2. **多一层目录名 = 命名空间**：`rules/backend/api-errors/RULE.md` 只在角色声明了 `backend` 命名空间时才下发。
    同名时，命名空间里的文件**整体替换**根级的同名文件，不是逐行合并。
 
-## 第一次放进 GitHub（网页版，5 步）
+## 成员怎么接入（3 步）
 
-1. 打开 https://github.com/new ，Repository name 填 `my-team-teamai`，选 **Private**，
-   不要勾 "Add a README file"（本地已经有了），点 Create repository。
-2. 把新建仓库页面给出的地址复制下来，例如 `https://github.com/你的账号/my-team-teamai.git`，
-   打开本地的 `teamai.yaml`，把 `repo:` 那一行换成它。
-3. 在 GitHub 仓库首页点 **"uploading an existing file"**，把本文件夹**里面**的内容全部拖进去，
-   提交信息填 `初始化团队 AI 资源仓库`。（拖的是里面的文件和文件夹，不是外层这个文件夹。）
-4. 更省事的办法是用命令行（已安装 Git）：
+```bash
+# 1. 装 CLI（Node 20+），已装过可跳过
+npm i -g teamai-cli
 
-   ```bash
-   cd my-team-teamai
-   git init
-   git add -A
-   git commit -m "初始化团队 AI 资源仓库"
-   git branch -M main
-   git remote add origin https://github.com/你的账号/my-team-teamai.git
-   git push -u origin main
-   ```
+# 2. 在自己的业务项目目录里接入（角色选 dev 或 qa）
+cd 你的项目目录
+teamai init https://gitee.com/zck200342/teamai.git --role dev
 
-5. 回到自己电脑接入：
+# 3. 确认拿到了东西
+teamai doctor
+teamai list
+```
 
-   ```bash
-   npm i -g teamai-cli
-   teamai init https://github.com/你的账号/my-team-teamai.git
-   teamai doctor
-   ```
+注意：Gitee 不在 teamai 内置的平台列表里，所以 `teamai.yaml` 里写的是 `provider: git`（通用 Git）。
+clone / pull / push 都走系统 git 和凭据助手，但**自动开 PR、网页侧成员接口不可用**——
+推送后要人在 Gitee 网页上手动开合并请求。
 
 ## 改完之后团队怎么拿到
 
 ```bash
-# 改一个技能：推到分支，走 PR；合并进 main 后，其他成员下次 pull 自动更新
+# 推一个技能到分支，再去 Gitee 网页开合并请求
 teamai push --branch feat/new-skill
 
 # 只推某个技能 / 推全部
@@ -96,10 +88,8 @@ teamai push --skill my-skill
 teamai push --all
 ```
 
-推送前建议先在本地校验：`teamai review --branch`。
-
-规则、子代理、环境变量同样用 `push`；`hooks/`、`mcp/`、`docs/` 用普通的 git 提交即可
-（`push` 不接管这三类）。
+合并进 main 之后，其他成员下次 `teamai pull` 就会更新。
+`hooks/`、`mcp/`、`docs/` 这三类不走 `push`，直接 `git commit` + `git push` 即可。
 
 ## 常见疑问
 
@@ -108,4 +98,5 @@ teamai push --all
 - **改了技能，成员多久生效？** 下次 `teamai pull`——通常在他们拉代码、或在 AI 工具里开新会话时自动触发。
 - **只想给部分人发某个技能？** 用 `manifest/roles.yaml` 的命名空间，不要为这个新建仓库。
 - **敏感信息放哪？** 永远不放进仓库。`env/secrets.yaml` 只声明 key 和获取地址。
-- **想换仓库名/团队名？** 改 `teamai.yaml` 的 `team`、`repo`，再全局替换 README 里的名字即可。
+- **仓库现在是公开的**：里面不要放内部业务代码、真实密钥、客户数据。要私有就在 Gitee 仓库设置里改成私有，
+   并把成员加成开发者。
