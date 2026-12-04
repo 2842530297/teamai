@@ -1,0 +1,20 @@
+# 团队身份配置：teamai 靠这个文件识别仓库。改动都要提交到 main。
+team: my-team
+description: my-team 的团队 AI 资源仓库（技能 / 规则 / 子代理 / 环境变量）
+# 换成你自己的仓库地址；用 teamai init 时它也会自动写入
+repo: https://github.com/your-org/my-team-teamai.git
+provider: github
+language: zh
+
+sharing:
+  # 团队强制规则：列在这里的文件成员删不掉也改不动
+  rules:
+    enforced: []
+  # 把下发的文件写进 clone 的 .git/info/exclude，避免污染业务仓库
+  gitExclude:
+    enabled: true
+  # 开启后，成员分享经验时 teamai 会提示把结论沉淀成团队知识
+  recall:
+    enabled: true
+  contributeHint:
+    enabled: true
