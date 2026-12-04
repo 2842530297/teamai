@@ -1,0 +1,12 @@
+# 团队 MCP 服务。拉取后会写进各工具自己的配置：
+#   Claude Code → 项目根 .mcp.json
+#   Codex       → .codex/config.toml
+#   Cursor      → .cursor/mcp.json
+servers:
+  - name: fetch
+    description: 抓取网页并转成 Markdown 的工具服务（uvx mcp-server-fetch）
+    transport: stdio
+    command: uvx
+    args:
+      - mcp-server-fetch
+    timeout: 60
