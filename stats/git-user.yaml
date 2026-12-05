@@ -49,3 +49,8 @@ daily:
     costMicros: 0
     cacheReadTokens: 9498496
     cacheEligibleInputTokens: 10122227
+workflows:
+  runs: 1
+  succeeded: 1
+  failed: 0
+  totalDurationMs: 5410
