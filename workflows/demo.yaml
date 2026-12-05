@@ -1,0 +1,10 @@
+schemaVersion: v1alpha1
+name: demo
+description: 最小可运行的 workflow 示例：按顺序执行两条命令
+invoke: ask
+steps:
+  - id: hello
+    command: echo "hello from teamai workflow demo"
+  - id: world
+    needs: [hello]
+    command: 'echo "world: 上一步执行完之后才运行"'
