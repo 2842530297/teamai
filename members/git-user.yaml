@@ -1,3 +1,5 @@
 username: git-user
 displayName: git-user
 registeredAt: 2026-12-05T09:29:53.345Z
+projects:
+  - example-project
