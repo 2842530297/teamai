@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "v1alpha1",
+  "run": "r8e829e496718ae37",
+  "workflow": "demo",
+  "sourceHash": "f1d8c933876695f48d8fe13868e195a1e4016226927bca21bc1923afb0c7dbc0",
+  "teamRevision": "202ceb39975cd502f048837b22109d7a1001bc06",
+  "phase": "start",
+  "runMode": "attended",
+  "origin": {
+    "source": "team"
+  },
+  "status": "running",
+  "startedAt": "2026-12-05T14:36:46.514Z",
+  "username": "git-user",
+  "publishedAt": "2026-12-05T14:36:46.973Z"
+}
