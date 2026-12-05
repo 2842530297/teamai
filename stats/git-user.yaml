@@ -1,26 +1,51 @@
 username: git-user
-updatedAt: 2026-12-05T09:51:28.039Z
-skills: {}
+updatedAt: 2026-12-05T10:31:03.739Z
+skills:
+  teamai:
+    count: 1
+    lastUsed: 2026-12-05T09:41:45.435Z
 interventions:
-  sessions: 2
+  sessions: 3
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 2
+prompts: 3
 tokens:
-  input: 0
-  output: 0
-  cacheRead: 0
+  input: 79197
+  output: 7474
+  cacheRead: 462336
   cacheCreation: 0
 attended:
   interventions:
-    sessions: 2
+    sessions: 3
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 2
+  prompts: 3
   tokens:
-    input: 0
-    output: 0
-    cacheRead: 0
+    input: 79197
+    output: 7474
+    cacheRead: 462336
     cacheCreation: 0
+  daily:
+    2026-12-05:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 94014
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 462336
+      cacheEligibleInputTokens: 541533
+daily:
+  2026-12-05:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 94014
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 462336
+    cacheEligibleInputTokens: 541533
