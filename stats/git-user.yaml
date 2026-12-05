@@ -1,0 +1,26 @@
+username: git-user
+updatedAt: 2026-12-05T09:41:38.916Z
+skills: {}
+interventions:
+  sessions: 1
+  interrupt: 0
+  toolReject: 0
+  correction: 0
+prompts: 1
+tokens:
+  input: 0
+  output: 0
+  cacheRead: 0
+  cacheCreation: 0
+attended:
+  interventions:
+    sessions: 1
+    interrupt: 0
+    toolReject: 0
+    correction: 0
+  prompts: 1
+  tokens:
+    input: 0
+    output: 0
+    cacheRead: 0
+    cacheCreation: 0
