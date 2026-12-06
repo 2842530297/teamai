@@ -247,6 +247,41 @@ teamai list
 
 如果没有异常，打开你初始化时指定的 AI Coding Agent（例如 Codex）聊天即可；会话启动时 TeamAI 会自动拉取团队仓库里的资源。
 
+### 普通成员如何提交自己的修改？
+
+普通成员通常不直接往 `master` 推文件，而是走「分支 + 合并请求」，让管理员（通常是创建仓库的人）审核后合并。
+
+**文档类（`docs/`）**
+
+文档直接改团队仓库里的 `docs/` 目录，然后推分支并在 Gitee 网页手动发起合并请求：
+
+```bash
+git clone https://gitee.com/zck200342/teamai.git
+cd teamai
+git checkout -b docs/update-guide
+
+# 修改或新增 docs/ 下的文档，例如：
+# docs/TeamAI-CLI-使用指南.md
+
+git add docs/TeamAI-CLI-使用指南.md
+git commit -m "docs: update guide"
+git push origin docs/update-guide
+```
+
+推完去 Gitee 仓库页发起 Merge Request，管理员合并后，其他成员下次 `teamai pull` 就会同步。如果普通成员没有仓库写权限，先在 Gitee 上 Fork 这个仓库，推到自己的 Fork，再从 Fork 向主仓库发起合并请求。
+
+**Skills / Rules 等 AI 资源**
+
+用 `teamai push`（或 `/teamai` 自然语言指令），TeamAI 会根据你接入时选择的角色，自动放到对应的命名空间目录：
+
+| 资源类型 | 仓库里的位置 |
+|--------|--------|
+| 文档 | `docs/` |
+| 通用技能（dev / qa 角色都有） | `skills/common/<技能名>/SKILL.md` |
+| 后端规范（dev 角色） | `rules/backend/<规则名>.md` |
+
+因为 Gitee 走的是通用 Git 接入（`provider: git`），TeamAI 不会自动创建 PR/MR；`teamai push` 推完分支后，需要到 Gitee 网页手动开合并请求。成员名册在 `teamai-reports` 分支由 TeamAI 自动维护，普通成员不需要手动上传。
+
 ## 四、实际使用案例：共享一个模型分析 Skill
 
 假设你经常需要 AI 分析不同的大模型源码，包括：
