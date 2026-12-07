@@ -34,7 +34,6 @@ Claude Code    Codex      Cursor    其它工具
 teamai.yaml              团队身份：仓库地址、平台、语言、下发策略（别删）
 manifest/
   roles.yaml             角色 → 命名空间（谁能拿到哪批资源）
-  projects.yaml          项目 → 命名空间（可选）
 skills/                  AI 技能：skills/<命名空间>/<技能名>/SKILL.md
 rules/                   编码规则：单文件 .md，或 <名字>/RULE.md 文件夹
 agents/                  子代理定义（.yaml，或 <名字>/AGENT.md）
