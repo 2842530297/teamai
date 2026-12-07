@@ -88,7 +88,14 @@ clone / pull / push 都走系统 git 和凭据助手，但**自动开 PR、网�
 teamai init https://github.com/2842530297/teamai --scope workspace
 ```
 
-按提示选择角色和 AI 工具。初始化完成后，可在项目目录中查看已同步的资源，例如 Claude Code 的技能位于 `.claude/skills/`。
+按提示选择角色和 AI 工具。看到 `teamai initialized successfully!` 后，团队资源会在下次启动 AI 会话时同步。也可以在项目目录中运行以下命令，立即同步并查看工作区状态：
+
+```bash
+teamai pull
+teamai status
+```
+
+同步完成后，可在项目目录中查看对应工具的资源，例如 Claude Code 的技能位于 `.claude/skills/`。
 
 ## 改完之后团队怎么拿到
 
