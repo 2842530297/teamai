@@ -1,0 +1,63 @@
+username: "2842530297"
+updatedAt: 2026-12-07T03:00:11.468Z
+skills:
+  teamai:
+    count: 2
+    lastUsed: 2026-12-07T02:59:18.379Z
+prompts: 6
+tokens:
+  input: 76928
+  output: 4739
+  cacheRead: 1114496
+  cacheCreation: 0
+daily:
+  2026-12-04:
+    sessionsEnded: 0
+    sessionsSucceeded: 0
+    promptTurns: 0
+    durationMs: 0
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-07:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 7
+    durationMs: 609602
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 1114496
+    cacheEligibleInputTokens: 1191424
+attended:
+  prompts: 6
+  tokens:
+    input: 76928
+    output: 4739
+    cacheRead: 1114496
+    cacheCreation: 0
+  daily:
+    2026-12-04:
+      sessionsEnded: 0
+      sessionsSucceeded: 0
+      promptTurns: 0
+      durationMs: 0
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
+      priceVersion: litellm-2026-10-31-b264711
+    2026-12-07:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 7
+      durationMs: 609602
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 1114496
+      cacheEligibleInputTokens: 1191424
