@@ -57,7 +57,7 @@ members/                 名册占位（真正的名册在 teamai-reports 分支
 2. **多一层目录名 = 命名空间**：`rules/backend/api-errors/RULE.md` 只在角色声明了 `backend` 时下发。
    同名时，命名空间里的文件**整体替换**根级同名文件，不是逐行合并。
 3. **技能必须放进命名空间**：设了 `manifest/roles.yaml` 之后，只有 `skills/<命名空间>/<技能名>/` 会下发，
-   而且要那个角色点名了该命名空间。所以团队通用技能放在 `skills/common/`，两个角色都写着 `skills: [common]`。
+   而且要那个角色点名了该命名空间。所以团队通用技能放在 `skills/common/`，`dev` 和 `qa` 都接收 `common`，并各自接收同名命名空间的技能。
    根级 `skills/<技能名>/` 只对没设角色的成员生效。
 
 ## 成员怎么接入（3 步）

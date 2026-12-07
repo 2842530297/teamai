@@ -8,14 +8,14 @@
 version: 1
 roles:
   - id: dev
-    description: 研发同学：通用规范 + 后端专项规范
+    description: 研发同学，接收通用规范、后端专项规范和研发技能
     resources:
       knowledge: [backend] # rules/backend/** 与 claudemd/backend/**
-      skills: [common]     # skills/common/** 对研发、测试都下发
+      skills: [common, dev]
       agents: []
   - id: qa
-    description: 测试同学：只要通用规范
+    description: 测试同学，接收通用规范和测试技能
     resources:
       knowledge: []
-      skills: [common]
+      skills: [common, qa]
       agents: []
