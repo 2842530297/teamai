@@ -80,6 +80,16 @@ teamai list
 clone / pull / push 都走系统 git 和凭据助手，但**自动开 PR、网页侧成员接口不可用**——
 推送后要人在 Gitee 网页上手动开合并请求。
 
+### 从 GitHub 接入
+
+如果团队使用 GitHub 上的仓库，在业务项目目录中用以下命令完成第 2 步：
+
+```bash
+teamai init https://github.com/2842530297/teamai --scope workspace
+```
+
+按提示选择角色和 AI 工具。初始化完成后，可在项目目录中查看已同步的资源，例如 Claude Code 的技能位于 `.claude/skills/`。
+
 ## 改完之后团队怎么拿到
 
 ```bash
