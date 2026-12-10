@@ -1,5 +1,5 @@
 username: "2842530297"
-updatedAt: 2026-12-09T08:16:57.082Z
+updatedAt: 2026-12-10T00:56:31.791Z
 skills:
   teamai:
     count: 8
@@ -7,7 +7,7 @@ skills:
   my-skill:
     count: 2
     lastUsed: 2026-12-07T03:38:41.348Z
-prompts: 183
+prompts: 186
 tokens:
   input: 1995380
   output: 268962
@@ -46,7 +46,7 @@ daily:
     cacheReadTokens: 33493248
     cacheEligibleInputTokens: 33879371
 attended:
-  prompts: 183
+  prompts: 186
   tokens:
     input: 1995380
     output: 268962
@@ -85,20 +85,20 @@ attended:
       cacheReadTokens: 33493248
       cacheEligibleInputTokens: 33879371
   interventions:
-    sessions: 28
+    sessions: 30
     interrupt: 0
     toolReject: 0
     correction: 3
 interventions:
-  sessions: 28
+  sessions: 30
   interrupt: 0
   toolReject: 0
   correction: 3
 outcomes:
   attended:
     none:
-      sessions: 12
+      sessions: 16
       tokens:
-        input: 1054436
-        output: 145693
-      interventions: 0
+        input: 1440559
+        output: 213575
+      interventions: 2
