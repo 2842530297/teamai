@@ -1,0 +1,4 @@
+interface:
+  display_name: "性能测试报告"
+  short_description: "根据压测结果、截图和运行脚本撰写或更新性能测试报告"
+  default_prompt: "使用 $performance-test-report，根据当前目录的压测结果写一份《性能测试报告》。"
