@@ -3,13 +3,56 @@
   "run": "rec198236036d4adc",
   "workflow": "paseo-demo",
   "sourceHash": "ca9dfb37b8f1a2ed076dd204a1b5ae7bd47063ca964e32dc63c2af207a1d610a",
-  "phase": "start",
+  "phase": "end",
   "runMode": "attended",
   "origin": {
     "source": "team"
   },
-  "status": "running",
+  "status": "failed",
   "startedAt": "2026-12-14T11:53:38.988Z",
   "username": "2842530297",
-  "publishedAt": "2026-12-14T11:53:39.443Z"
+  "publishedAt": "2026-12-14T11:53:44.638Z",
+  "driver": {
+    "kind": "local"
+  },
+  "failure": {
+    "code": "workspace_base"
+  },
+  "endedAt": "2026-12-14T11:53:44.625Z",
+  "retainedUntil": "2026-12-28T11:53:44.625Z",
+  "durationMs": 5637,
+  "steps": [
+    {
+      "step": "project-structure",
+      "pass": 1,
+      "outcome": "failed"
+    },
+    {
+      "step": "project-structure.inspect",
+      "pass": 1,
+      "outcome": "failed"
+    },
+    {
+      "step": "project-skills",
+      "pass": 1,
+      "outcome": "failed"
+    },
+    {
+      "step": "project-skills.inspect",
+      "pass": 1,
+      "outcome": "failed"
+    },
+    {
+      "step": "summarize",
+      "pass": 1
+    }
+  ],
+  "stepCounts": {
+    "total": 5,
+    "succeeded": 0,
+    "failed": 4,
+    "skipped": 1,
+    "cancelled": 0
+  },
+  "iterations": 0
 }
