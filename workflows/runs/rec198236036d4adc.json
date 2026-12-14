@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "v1alpha1",
+  "run": "rec198236036d4adc",
+  "workflow": "paseo-demo",
+  "sourceHash": "ca9dfb37b8f1a2ed076dd204a1b5ae7bd47063ca964e32dc63c2af207a1d610a",
+  "phase": "start",
+  "runMode": "attended",
+  "origin": {
+    "source": "team"
+  },
+  "status": "running",
+  "startedAt": "2026-12-14T11:53:38.988Z",
+  "username": "2842530297",
+  "publishedAt": "2026-12-14T11:53:39.443Z"
+}
