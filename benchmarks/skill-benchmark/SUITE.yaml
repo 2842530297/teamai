@@ -1,0 +1,15 @@
+schemaVersion: v1alpha1
+name: skill-benchmark
+# 待替换为任务所在的业务仓库地址。
+repo: https://example.invalid/your-project.git
+defaults:
+  tool: codex
+  role: dev
+arms:
+  - name: with-skill
+  - name: without-skill
+    team:
+      # 待替换为目标 Skill 在 TeamAI 资源仓库中的相对路径。
+      without: [skills/dev/noop-test]
+repetitions: 1
+timeout: 30m
