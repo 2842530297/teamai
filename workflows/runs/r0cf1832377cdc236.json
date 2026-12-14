@@ -3,13 +3,73 @@
   "run": "r0cf1832377cdc236",
   "workflow": "paseo-demo",
   "sourceHash": "ca9dfb37b8f1a2ed076dd204a1b5ae7bd47063ca964e32dc63c2af207a1d610a",
-  "phase": "start",
+  "phase": "end",
   "runMode": "attended",
   "origin": {
     "source": "team"
   },
-  "status": "running",
+  "status": "cancelled",
   "startedAt": "2026-12-14T11:56:11.484Z",
   "username": "2842530297",
-  "publishedAt": "2026-12-14T11:56:11.819Z"
+  "publishedAt": "2026-12-14T11:57:52.619Z",
+  "driver": {
+    "kind": "local"
+  },
+  "endedAt": "2026-12-14T11:57:52.611Z",
+  "retainedUntil": "2026-12-28T11:57:52.611Z",
+  "durationMs": 101127,
+  "steps": [
+    {
+      "step": "project-structure",
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "project-structure.inspect",
+      "pass": 1,
+      "agent": {
+        "v": 1,
+        "tool": {
+          "name": "codex"
+        },
+        "project": {
+          "commit": "93885cbaabd43b5aeaad56a6fd27624fd6b45e67",
+          "dirty": false
+        },
+        "teamai": "0.31.0",
+        "driver": "local"
+      },
+      "tool": "codex",
+      "outcome": "success",
+      "tokens": {
+        "input": 86486,
+        "output": 794,
+        "cachedInput": 77312
+      },
+      "runMode": "attended"
+    },
+    {
+      "step": "project-skills",
+      "pass": 1,
+      "outcome": "cancelled"
+    },
+    {
+      "step": "project-skills.inspect",
+      "pass": 1,
+      "outcome": "cancelled",
+      "runMode": "attended"
+    },
+    {
+      "step": "summarize",
+      "pass": 1
+    }
+  ],
+  "stepCounts": {
+    "total": 5,
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 1,
+    "cancelled": 2
+  },
+  "iterations": 1
 }

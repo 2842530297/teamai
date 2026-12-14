@@ -180,7 +180,7 @@ outcomes:
         output: 4132
       interventions: 0
 workflows:
-  runs: 1
+  runs: 2
   succeeded: 0
   failed: 1
-  totalDurationMs: 5637
+  totalDurationMs: 106764
