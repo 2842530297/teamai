@@ -1,0 +1,5 @@
+version: 1
+projects:
+  - id: default
+    name: 默认项目
+    resources: {}
