@@ -1,0 +1,25 @@
+version: 2
+votes:
+  读取-utf-8-csv-表头时识别-bom-2026-12-11-j72bf7:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-14T02:10:13.488Z
+    recalled_session_count: 1
+  TeamAI-CLI-使用指南:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-14T02:10:13.488Z
+    recalled_session_count: 1
+  architecture:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-14T02:10:13.488Z
+    recalled_session_count: 1
+  onboarding:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-14T02:10:13.488Z
+    recalled_session_count: 1
+deltas: {}
+deliveredSyncIds:
+  - 25a2df26-1607-41e1-9139-604598b28c8b
