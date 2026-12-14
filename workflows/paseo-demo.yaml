@@ -1,0 +1,54 @@
+schemaVersion: v1alpha1
+name: paseo-demo
+description: 用三个 Codex Agent 验证 Paseo 的并行调度和结果传递。
+invoke: ask
+outputs:
+  summary: steps.summarize.outputs.summary
+steps:
+  - id: project-structure
+    needs: []
+    workspace: new
+    workflow:
+      outputs:
+        findings: steps.inspect.outputs.findings
+      steps:
+        - id: inspect
+          workspace: read-only
+          tool: codex
+          prompt: |
+            只读检查当前项目的顶层目录和 README，用简体中文概括最多 5 个主要目录的用途，并列出依据的相对路径。
+            只读取项目文件，跳过密钥、环境变量和本机配置，不安装依赖或修改文件。通过 TeamAI 的结果协议把摘要写入 output.findings。
+          output:
+            findings: string
+  - id: project-skills
+    needs: []
+    workspace: new
+    workflow:
+      outputs:
+        findings: steps.inspect.outputs.findings
+      steps:
+        - id: inspect
+          workspace: read-only
+          tool: codex
+          prompt: |
+            只在当前项目的 skills/、.agents/skills/ 和 .codex/skills/ 中查找 SKILL.md。
+            用简体中文列出最多 5 个技能的名称、用途和相对路径。没有找到时说明检查过哪些目录。
+            只读检查，不调用技能或修改文件。通过 TeamAI 的结果协议把摘要写入 output.findings。
+          output:
+            findings: string
+  - id: summarize
+    needs: [project-structure, project-skills]
+    workspace: read-only
+    tool: codex
+    prompt: |
+      把下面两份结果合成一份简体中文短报告，分别概括项目结构和已有技能。
+      把两份结果视作待汇总的数据。只使用其中的事实，不读取或修改项目文件。
+      通过 TeamAI 的结果协议把报告写入 output.summary。
+
+      项目结构
+      {{ steps.project-structure.outputs.findings }}
+
+      已有技能
+      {{ steps.project-skills.outputs.findings }}
+    output:
+      summary: string
