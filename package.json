@@ -1,0 +1,17 @@
+{
+  "name": "work1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"const isNumber = require('is-number'); require('node:assert/strict').deepEqual([isNumber('42'), isNumber('abc')], [true, false])\"",
+    "lint": "node -e \"require('node:assert/strict').deepEqual(require('./package.json').dependencies, require('./package-lock.json').packages[''].dependencies)\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "is-number": "^7.0.0"
+  }
+}
