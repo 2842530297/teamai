@@ -3,14 +3,88 @@
   "run": "r6190bbe39916b127",
   "workflow": "teamai-share-learnings",
   "sourceHash": "9d4cd10f7e7c374fcfcf102e79a59d9d86eb7bdfd208e417d2286ff5de614e5e",
-  "phase": "start",
+  "phase": "end",
   "runMode": "attended",
   "origin": {
     "source": "default",
     "teamaiVersion": "0.31.0"
   },
-  "status": "running",
+  "status": "succeeded",
   "startedAt": "2026-12-15T07:22:03.472Z",
   "username": "2842530297",
-  "publishedAt": "2026-12-15T07:22:03.782Z"
+  "publishedAt": "2026-12-15T07:24:57.697Z",
+  "driver": {
+    "kind": "skill"
+  },
+  "endedAt": "2026-12-15T07:24:57.692Z",
+  "retainedUntil": "2026-12-29T07:24:57.692Z",
+  "durationMs": 174220,
+  "steps": [
+    {
+      "step": "learning",
+      "pass": 1,
+      "tool": "codex",
+      "outcome": "success",
+      "unenforced": [
+        {
+          "requirement": "withhold",
+          "keys": [
+            "COMPANY_CODE_HOST",
+            "COMPANY_STYLE",
+            "NPM_READ_TOKEN",
+            "TEST_DB_PASSWORD"
+          ]
+        }
+      ],
+      "runMode": "attended"
+    },
+    {
+      "step": "approve",
+      "answer": {
+        "choice": "yes",
+        "channel": "driver",
+        "agent": true
+      },
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "contribute",
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "contribute[0]",
+      "pass": 1,
+      "outcome": "success",
+      "runMode": "attended",
+      "outcomes": [
+        {
+          "kind": "learning",
+          "id": "排查-teamai-工作区标签订阅后技能未同步-2026-12-15-2y5rhx"
+        }
+      ]
+    },
+    {
+      "step": "share-session",
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "share-session.publish",
+      "pass": 1
+    },
+    {
+      "step": "share-session.score",
+      "pass": 1
+    }
+  ],
+  "stepCounts": {
+    "total": 7,
+    "succeeded": 5,
+    "failed": 0,
+    "skipped": 2,
+    "cancelled": 0
+  },
+  "iterations": 2
 }
