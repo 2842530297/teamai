@@ -19,3 +19,7 @@ sharing:
     enabled: true
   contributeHint:
     enabled: true
+
+sources:
+  - name: source-demo
+    repo: https://github.com/947046599/teamai-source-demo.git
