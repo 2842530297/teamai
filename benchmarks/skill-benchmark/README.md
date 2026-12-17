@@ -9,19 +9,29 @@
 
 ## 校验与运行
 
-填完后提交并推送配置分支。在已接入该 GitHub 团队仓库的业务项目检出目录中执行以下命令，把 `your-benchmark-branch` 换成实际分支名。`--team-ref` 将当前工作区固定到该分支，执行 `teamai pull --team-ref master` 可恢复跟随默认分支。
+先把填好的配置提交并推送到 GitHub 团队仓库的一个分支。在一次性 CI 运行器或容器里安装 TeamAI CLI 和所选工具，并登录该工具。克隆 `SUITE.yaml` 的 `repo` 指向的业务仓库，确认该检出能拿到 `startingCommit`。在业务仓库检出目录中，按工作区范围接入 TeamAI。
+
+```bash
+teamai init https://github.com/2842530297/teamai.git --provider git --scope workspace --role dev --agent codex
+```
+
+如果 `defaults.tool` 或 `defaults.role` 已变更，相应替换示例里的 `--agent` 或 `--role`。运行环境要使用独立的用户目录。若同一用户下已按用户范围接入这个团队仓库，CLI 会拒绝固定分支和运行基准测试。在该用户下换目录或仅关闭工作区继承，仍会遇到同仓库的用户范围安装冲突。
+
+在同一个业务仓库检出目录中执行以下命令。把 `your-benchmark-branch` 换成你已经推送的实际配置分支。如果配置已合入 `master`，可以运行 `teamai pull` 和 `teamai review --branch master`。
 
 ```bash
 teamai pull --team-ref your-benchmark-branch
 teamai review --branch your-benchmark-branch
 ```
 
-分支检查验证 YAML 和配置结构，无需调用模型。正式运行时，在已安装并登录所选工具的一次性 CI 运行器或容器里，先按上面的步骤同步套件，再从同一业务项目检出目录运行以下命令。
+分支检查验证 YAML 和配置结构，无需调用模型。检查通过后，在同一检出目录运行基准测试。
 
 ```bash
 teamai benchmark run skill-benchmark --sandbox
 ```
 
 实际运行会调用模型执行任务，并根据 `successCriteria` 评分。示例的仓库 URL 和提交 SHA 都是占位值，运行前需替换。
+
+如果提示找不到分支，先在 GitHub 确认已推送填好的配置，再检查上一条 `teamai pull --team-ref` 是否成功。
 
 [TeamAI CLI 官方 Benchmarks 指南](https://github.com/Tencent/teamai-cli/blob/main/docs/guide/benchmarks.md)
