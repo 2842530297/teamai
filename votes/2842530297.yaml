@@ -6,20 +6,46 @@ votes:
     last_recalled_at: 2026-12-14T02:10:13.488Z
     recalled_session_count: 1
   TeamAI-CLI-使用指南:
-    recalled_count: 1
+    recalled_count: 3
     upvoted_count: 0
-    last_recalled_at: 2026-12-14T02:10:13.488Z
-    recalled_session_count: 1
+    last_recalled_at: 2026-12-17T00:58:00.287Z
+    recalled_session_count: 2
   architecture:
     recalled_count: 1
     upvoted_count: 0
     last_recalled_at: 2026-12-14T02:10:13.488Z
     recalled_session_count: 1
   onboarding:
+    recalled_count: 2
+    upvoted_count: 0
+    last_recalled_at: 2026-12-17T00:58:00.287Z
+    recalled_session_count: 2
+  排查-teamai-工作区标签订阅后技能未同步-2026-12-15-2y5rhx:
+    recalled_count: 2
+    upvoted_count: 0
+    last_recalled_at: 2026-12-17T00:58:00.287Z
+    recalled_session_count: 1
+  teamai-经验投稿时核对-github-身份与写权限-2026-12-15:
     recalled_count: 1
     upvoted_count: 0
-    last_recalled_at: 2026-12-14T02:10:13.488Z
+    last_recalled_at: 2026-12-17T00:57:49.064Z
+    recalled_session_count: 1
+  teamai-工作区接入与仪表盘的验证方法-2026-12-15:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-17T00:57:49.064Z
+    recalled_session_count: 1
+  team-conventions:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-17T00:57:49.064Z
+    recalled_session_count: 1
+  sync-test:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-17T00:58:00.287Z
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
   - 25a2df26-1607-41e1-9139-604598b28c8b
+  - 1439f20e-2ab1-47a1-a2bf-d303cfb56711
