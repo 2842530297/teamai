@@ -1,5 +1,5 @@
 username: "2842530297"
-updatedAt: 2026-12-22T11:35:06.331Z
+updatedAt: 2026-12-22T11:39:14.552Z
 skills:
   teamai:
     count: 40
@@ -17,16 +17,16 @@ skills:
     count: 4
     lastUsed: 2026-12-14T07:54:32.776Z
   fix-code-defect:
-    count: 2
-    lastUsed: 2026-12-22T02:02:20.197Z
+    count: 3
+    lastUsed: 2026-12-22T11:39:06.483Z
   implement-feature:
     count: 2
     lastUsed: 2026-12-22T01:51:38.027Z
-prompts: 1276
+prompts: 849
 tokens:
-  input: 13806309
-  output: 1693109
-  cacheRead: 563910168
+  input: 8977468
+  output: 1131129
+  cacheRead: 370004130
   cacheCreation: 0
 daily:
   2026-12-04:
@@ -84,13 +84,13 @@ daily:
   2026-12-14:
     sessionsEnded: 23
     sessionsSucceeded: 22
-    promptTurns: 87
-    durationMs: 13375934
+    promptTurns: 84
+    durationMs: 12270553
     sessionsCorrected: 1
     pricedRequests: 0
     costMicros: 0
-    cacheReadTokens: 93719299
-    cacheEligibleInputTokens: 96356871
+    cacheReadTokens: 84837888
+    cacheEligibleInputTokens: 87294488
   2026-12-15:
     sessionsEnded: 11
     sessionsSucceeded: 9
@@ -101,53 +101,33 @@ daily:
     costMicros: 0
     cacheReadTokens: 47368962
     cacheEligibleInputTokens: 48470843
-  2026-12-17:
-    sessionsEnded: 11
-    sessionsSucceeded: 11
-    promptTurns: 77
-    durationMs: 10385700
+  2026-12-21:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 6
+    durationMs: 461393
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
-    cacheReadTokens: 68234013
-    cacheEligibleInputTokens: 69654220
-  2026-12-18:
-    sessionsEnded: 8
-    sessionsSucceeded: 7
-    promptTurns: 19
-    durationMs: 1738502
-    sessionsCorrected: 1
-    pricedRequests: 0
-    costMicros: 0
-    cacheReadTokens: 5704340
-    cacheEligibleInputTokens: 5940756
-  2026-12-21:
-    sessionsEnded: 7
-    sessionsSucceeded: 6
-    promptTurns: 94
-    durationMs: 12678878
-    sessionsCorrected: 1
-    pricedRequests: 0
-    costMicros: 0
-    cacheReadTokens: 45747681
-    cacheEligibleInputTokens: 47457379
+    cacheReadTokens: 672462
+    cacheEligibleInputTokens: 788643
   2026-12-22:
-    sessionsEnded: 23
-    sessionsSucceeded: 22
-    promptTurns: 67
-    durationMs: 10250539
-    sessionsCorrected: 1
-    pricedRequests: 160
-    costMicros: 1041057
-    cacheReadTokens: 77201182
-    cacheEligibleInputTokens: 78729333
+    sessionsEnded: 3
+    sessionsSucceeded: 3
+    promptTurns: 14
+    durationMs: 1850515
+    sessionsCorrected: 0
+    pricedRequests: 62
+    costMicros: 110805
+    cacheReadTokens: 11190127
+    cacheEligibleInputTokens: 11320549
     priceVersion: litellm-2026-10-31-b264711
 attended:
-  prompts: 1276
+  prompts: 849
   tokens:
-    input: 13806309
-    output: 1693109
-    cacheRead: 563910168
+    input: 8977468
+    output: 1131129
+    cacheRead: 370004130
     cacheCreation: 0
   daily:
     2026-12-04:
@@ -205,13 +185,13 @@ attended:
     2026-12-14:
       sessionsEnded: 23
       sessionsSucceeded: 22
-      promptTurns: 87
-      durationMs: 13375934
+      promptTurns: 84
+      durationMs: 12270553
       sessionsCorrected: 1
       pricedRequests: 0
       costMicros: 0
-      cacheReadTokens: 93719299
-      cacheEligibleInputTokens: 96356871
+      cacheReadTokens: 84837888
+      cacheEligibleInputTokens: 87294488
     2026-12-15:
       sessionsEnded: 11
       sessionsSucceeded: 9
@@ -222,65 +202,45 @@ attended:
       costMicros: 0
       cacheReadTokens: 47368962
       cacheEligibleInputTokens: 48470843
-    2026-12-17:
-      sessionsEnded: 11
-      sessionsSucceeded: 11
-      promptTurns: 77
-      durationMs: 10385700
+    2026-12-21:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 6
+      durationMs: 461393
       sessionsCorrected: 0
       pricedRequests: 0
       costMicros: 0
-      cacheReadTokens: 68234013
-      cacheEligibleInputTokens: 69654220
-    2026-12-18:
-      sessionsEnded: 8
-      sessionsSucceeded: 7
-      promptTurns: 19
-      durationMs: 1738502
-      sessionsCorrected: 1
-      pricedRequests: 0
-      costMicros: 0
-      cacheReadTokens: 5704340
-      cacheEligibleInputTokens: 5940756
-    2026-12-21:
-      sessionsEnded: 7
-      sessionsSucceeded: 6
-      promptTurns: 94
-      durationMs: 12678878
-      sessionsCorrected: 1
-      pricedRequests: 0
-      costMicros: 0
-      cacheReadTokens: 45747681
-      cacheEligibleInputTokens: 47457379
+      cacheReadTokens: 672462
+      cacheEligibleInputTokens: 788643
     2026-12-22:
-      sessionsEnded: 23
-      sessionsSucceeded: 22
-      promptTurns: 67
-      durationMs: 10250539
-      sessionsCorrected: 1
-      pricedRequests: 160
-      costMicros: 1041057
-      cacheReadTokens: 77201182
-      cacheEligibleInputTokens: 78729333
+      sessionsEnded: 3
+      sessionsSucceeded: 3
+      promptTurns: 14
+      durationMs: 1850515
+      sessionsCorrected: 0
+      pricedRequests: 62
+      costMicros: 110805
+      cacheReadTokens: 11190127
+      cacheEligibleInputTokens: 11320549
       priceVersion: litellm-2026-10-31-b264711
   interventions:
-    sessions: 604
+    sessions: 372
     interrupt: 0
     toolReject: 0
-    correction: 15
+    correction: 11
 interventions:
-  sessions: 604
+  sessions: 372
   interrupt: 0
   toolReject: 0
-  correction: 15
+  correction: 11
 outcomes:
   attended:
     none:
       sessions: 604
       tokens:
-        input: 9087797
-        output: 1200051
-      interventions: 9
+        input: 5040578
+        output: 729557
+      interventions: 7
     commit:
       sessions: 1
       tokens:
